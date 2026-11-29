@@ -1,9 +1,16 @@
 "use client";
 
 import { Separator } from "@repo/design-system/components/ui/separator";
+import {
+  ToggleGroup,
+  ToggleGroupItem,
+} from "@repo/design-system/components/ui/toggle-group";
 import { cn } from "@repo/design-system/lib/utils";
+import { Monitor, Moon, Sun } from "lucide-react";
 import Link from "next/link";
+import { useTheme } from "next-themes";
 import type * as React from "react";
+import { useEffect, useState } from "react";
 
 export interface FooterLink {
   external?: boolean;
@@ -43,6 +50,10 @@ export function Footer({
 }: FooterProps) {
   const currentYear = new Date().getFullYear();
   const defaultCopyright = `© ${currentYear} All rights reserved.`;
+  const { theme, setTheme } = useTheme();
+  // The stored theme is only known on the client; selecting it before mount causes a hydration mismatch.
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => setMounted(true), []);
 
   return (
     <footer className={cn("border-t bg-background", className)}>
@@ -119,19 +130,43 @@ export function Footer({
           <p className="text-muted-foreground text-sm">
             {copyright || defaultCopyright}
           </p>
-          {bottomLinks.length > 0 && (
-            <nav className="flex items-center gap-4">
-              {bottomLinks.map((link) => (
-                <Link
-                  className="text-muted-foreground text-sm transition-colors hover:text-foreground"
-                  href={link.href}
-                  key={link.label}
-                >
-                  {link.label}
-                </Link>
-              ))}
-            </nav>
-          )}
+          <div className="flex flex-wrap items-center justify-center gap-4">
+            {bottomLinks.length > 0 && (
+              <nav className="flex items-center gap-4">
+                {bottomLinks.map((link) => (
+                  <Link
+                    className="text-muted-foreground text-sm transition-colors hover:text-foreground"
+                    href={link.href}
+                    key={link.label}
+                  >
+                    {link.label}
+                  </Link>
+                ))}
+              </nav>
+            )}
+            <ToggleGroup
+              aria-label="Theme"
+              onValueChange={(value) => {
+                if (value) {
+                  setTheme(value);
+                }
+              }}
+              size="sm"
+              type="single"
+              value={mounted ? theme : ""}
+              variant="outline"
+            >
+              <ToggleGroupItem aria-label="System theme" value="system">
+                <Monitor />
+              </ToggleGroupItem>
+              <ToggleGroupItem aria-label="Light theme" value="light">
+                <Sun />
+              </ToggleGroupItem>
+              <ToggleGroupItem aria-label="Dark theme" value="dark">
+                <Moon />
+              </ToggleGroupItem>
+            </ToggleGroup>
+          </div>
         </div>
       </div>
     </footer>

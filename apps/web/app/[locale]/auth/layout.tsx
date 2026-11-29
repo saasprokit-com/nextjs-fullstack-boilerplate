@@ -24,7 +24,7 @@ export default async function AuthLayout({
   }
 
   return (
-    <main className="flex min-h-screen items-center justify-center bg-gray-50 px-4 py-12 dark:bg-gray-900">
+    <main className="flex min-h-screen items-center justify-center px-4 py-12">
       {children}
     </main>
   );
