@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="title desc">
+  <title id="title">SaaSProKit</title>
+  <desc id="desc">Production-grade Next.js 16 SaaS boilerplate: multi-org auth, Stripe billing, Prisma, shadcn/ui, Turborepo.</desc>
+  <defs>
+    <!-- Brand primary lab(52.7353% 69.5375 61.5072) = #ec3013; hex because not every image viewer parses lab() -->
+    <radialGradient id="glow" cx="0.78" cy="0.45" r="0.55">
+      <stop offset="0" stop-color="#ec3013" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#ec3013" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fade" cx="0.5" cy="0.5" r="0.7">
+      <stop offset="0" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="gridMask"><rect width="1280" height="640" fill="url(#fade)"/></mask>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity="0.05"/>
+    </pattern>
+  </defs>
+
+  <!-- Rounded corners + soft rim so the dark card sits smoothly on GitHub's light theme -->
+  <rect width="1280" height="640" rx="24" fill="#0a0a0a"/>
+  <rect width="1280" height="640" rx="24" fill="url(#grid)" mask="url(#gridMask)"/>
+  <rect width="1280" height="640" rx="24" fill="url(#glow)"/>
+
+  <g font-family="ui-sans-serif, -apple-system, 'Segoe UI', Inter, Helvetica, Arial, sans-serif">
+    <!-- Eyebrow -->
+    <rect x="80" y="72" width="310" height="34" rx="17" fill="#ec3013" fill-opacity="0.12" stroke="#ec3013" stroke-opacity="0.5"/>
+    <circle cx="100" cy="89" r="4" fill="#ec3013"/>
+    <text x="114" y="94.5" font-size="14" font-weight="600" letter-spacing="1.6" fill="#ff9e7f">NEXT.JS 16 SAAS BOILERPLATE</text>
+
+    <!-- Name -->
+    <text x="76" y="208" font-size="92" font-weight="800" letter-spacing="-3" fill="#fafafa">SaaS<tspan fill="#ec3013">Pro</tspan>Kit</text>
+
+    <!-- Tagline -->
+    <text font-size="24" fill="#a3a3a3">
+      <tspan x="80" y="262">Production-grade monorepo with multi-org</tspan>
+      <tspan x="80" y="296">auth, billing, and i18n built in.</tspan>
+    </text>
+
+    <!-- Tech chips -->
+    <g font-size="17" font-weight="500" fill="#e5e5e5" text-anchor="middle">
+      <g>
+        <rect x="80"  y="340" width="128" height="40" rx="20" fill="#171717" stroke="#2e2e2e"/><text x="144" y="366">Next.js 16</text>
+        <rect x="220" y="340" width="138" height="40" rx="20" fill="#171717" stroke="#2e2e2e"/><text x="289" y="366">Better Auth</text>
+        <rect x="370" y="340" width="210" height="40" rx="20" fill="#171717" stroke="#2e2e2e"/><text x="475" y="366">Prisma + PostgreSQL</text>
+      </g>
+      <g>
+        <rect x="80"  y="392" width="164" height="40" rx="20" fill="#171717" stroke="#2e2e2e"/><text x="162" y="418">Stripe Billing</text>
+        <rect x="256" y="392" width="120" height="40" rx="20" fill="#171717" stroke="#2e2e2e"/><text x="316" y="418">shadcn/ui</text>
+        <rect x="388" y="392" width="164" height="40" rx="20" fill="#171717" stroke="#2e2e2e"/><text x="470" y="418">Tailwind CSS 4</text>
+      </g>
+      <g>
+        <rect x="80"  y="444" width="124" height="40" rx="20" fill="#171717" stroke="#2e2e2e"/><text x="142" y="470">Turborepo</text>
+        <rect x="216" y="444" width="140" height="40" rx="20" fill="#171717" stroke="#2e2e2e"/><text x="286" y="470">React Email</text>
+        <rect x="368" y="444" width="210" height="40" rx="20" fill="#171717" stroke="#2e2e2e"/><text x="473" y="470">Vitest + Playwright</text>
+      </g>
+    </g>
+
+    <!-- Feature line -->
+    <text x="80" y="548" font-size="16" fill="#737373">Org RBAC&#160; · &#160;Per-org billing&#160; · &#160;2FA&#160; · &#160;Magic links&#160; · &#160;Server-driven tables</text>
+  </g>
+
+  <!-- Terminal -->
+  <g>
+    <rect x="752" y="112" width="456" height="416" rx="14" fill="#121212" stroke="#2a2a2a"/>
+    <path d="M766 112h428a14 14 0 0 1 14 14v30H752v-30a14 14 0 0 1 14-14z" fill="#1a1a1a"/>
+    <line x1="752" y1="156" x2="1208" y2="156" stroke="#2a2a2a"/>
+    <circle cx="776" cy="134" r="6" fill="#3f3f3f"/>
+    <circle cx="796" cy="134" r="6" fill="#3f3f3f"/>
+    <circle cx="816" cy="134" r="6" fill="#3f3f3f"/>
+    <text x="980" y="139" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#737373" text-anchor="middle">~/saasprokit</text>
+
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#d4d4d4">
+      <text x="780" y="196"><tspan fill="#ec3013">$</tspan> pnpm install</text>
+      <text x="780" y="224"><tspan fill="#ec3013">$</tspan> pnpm run setup</text>
+      <text x="780" y="252" fill="#a3a3a3"><tspan fill="#60a5fa">?</tspan> Project name <tspan fill="#525252">›</tspan> <tspan fill="#e5e5e5">acme</tspan></text>
+      <text x="780" y="280" fill="#a3a3a3"><tspan fill="#60a5fa">?</tspan> Where will you deploy <tspan fill="#525252">›</tspan> <tspan fill="#e5e5e5">Vercel</tspan></text>
+      <text x="780" y="308" fill="#a3a3a3"><tspan fill="#4ade80">✓</tspan> wrote apps/web/.env.local</text>
+      <text x="780" y="344"><tspan fill="#ec3013">$</tspan> pnpm migrate &amp;&amp; pnpm dev</text>
+      <text x="798" y="372" fill="#a3a3a3">web<tspan x="900" fill="#525252">→</tspan><tspan x="924" fill="#e5e5e5">localhost:3000</tspan></text>
+      <text x="798" y="400" fill="#a3a3a3">email<tspan x="900" fill="#525252">→</tspan><tspan x="924" fill="#e5e5e5">localhost:3003</tspan></text>
+      <text x="798" y="428" fill="#a3a3a3">docs<tspan x="900" fill="#525252">→</tspan><tspan x="924" fill="#e5e5e5">localhost:3004</tspan></text>
+      <text x="798" y="456" fill="#a3a3a3">storybook<tspan x="900" fill="#525252">→</tspan><tspan x="924" fill="#e5e5e5">localhost:6006</tspan></text>
+      <text x="780" y="492"><tspan fill="#4ade80">✓</tspan> Ready<tspan fill="#ec3013"> ▍</tspan></text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="1278" height="638" rx="23" fill="none" stroke="#a3a3a3" stroke-opacity="0.45" stroke-width="2"/>
+</svg>
