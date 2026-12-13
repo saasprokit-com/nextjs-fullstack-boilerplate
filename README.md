@@ -1,5 +1,7 @@
 # SaaSProKit
 
+![SaaSProKit: Next.js 16 SaaS boilerplate with Better Auth, Stripe, Prisma, shadcn/ui and Turborepo](.github/assets/banner.svg)
+
 **Production-grade Next.js 16 SaaS monorepo with multi-organization support.**
 
 ## Overview

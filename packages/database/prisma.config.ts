@@ -1,5 +1,8 @@
-import "dotenv/config";
+import { config } from "dotenv";
 import { defineConfig, env } from "prisma/config";
+
+// Resolve .env next to this file, not cwd — apps/studio runs the CLI from its own dir.
+config({ path: new URL(".env", import.meta.url), quiet: true });
 
 // This file configures the Prisma CLI (migrations, db push, studio).
 // The datasource URL is used by CLI tools only.

@@ -64,7 +64,9 @@
       "!packages/storage/magic-bytes.ts",
       "!packages/email/i18n/index.ts",
       "!**/*.test.ts",
-      "!**/*.spec.ts"
+      "!**/*.spec.ts",
+      // The HTML formatter splits <text>/<tspan> onto lines; SVG renders that whitespace ("SaaS Pro Kit").
+      "!**/*.svg"
     ]
   }
 }
